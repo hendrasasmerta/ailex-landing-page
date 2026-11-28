@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AIlex – Agentic AI untuk Pekerjaan Hukum | hukumonline</title>
+  <meta name="description" content="Lakukan riset, susun dokumen, dan telaah pekerjaan hukum dengan Agentic AI yang berlandaskan sumber hukum Indonesia terkurasi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="nav-scrim" hidden></div>
+  <div class="topbar">
+    <a class="topbar__link" href="#">Katalog Produk <img src="assets/squares-four.svg" width="14" height="14" alt="" /></a>
+  </div>
+  <div class="mainbar">
+    <div class="mainbar__left">
+      <button class="sidebar-toggle" type="button" aria-label="Buka menu hukumonline">
+        <img src="assets/list.svg" width="32" height="32" alt="" />
+      </button>
+      <a class="hol-logo" href="#" aria-label="hukumonline"><img src="assets/hol-white.png" alt="hukumonline" /></a>
+      <nav class="menus" aria-label="Navigasi utama">
+        <button class="menu-item" type="button" aria-expanded="false" aria-controls="mega-platform">Platform <img src="assets/caret-down.svg" width="16" height="16" alt="" /></button>
+        <button class="menu-item" type="button" aria-expanded="false" aria-controls="mega-solutions">Solutions <img src="assets/caret-down.svg" width="16" height="16" alt="" /></button>
+        <a class="menu-item" href="#security">Security</a>
+        <button class="menu-item" type="button" aria-expanded="false" aria-controls="mega-programs">Programs <img src="assets/caret-down.svg" width="16" height="16" alt="" /></button>
+        <button class="menu-item" type="button" aria-expanded="false" aria-controls="mega-resources">Resources <img src="assets/caret-down.svg" width="16" height="16" alt="" /></button>
+        <a class="menu-item" href="#customers">Customer Stories</a>
+      </nav>
+    </div>
+    <div class="mainbar__right">
+      <button class="lang" type="button" aria-label="Ganti bahasa">
+        <img src="assets/globe.svg" width="20" height="20" alt="" /> ID <img src="assets/caret-down-lang.svg" width="16" height="16" alt="" />
+      </button>
+      <a class="login" href="#">Masuk <img src="assets/sign-in.svg" width="20" height="20" alt="" /></a>
+      <a class="btn btn--yellow btn--sm" href="#">Coba Gratis</a>
+    </div>
+      <!-- ===== Mega menus (DUMMY content mirrored from the page sections; links point to on-page anchors) ===== -->
+      <div class="mega" id="mega-platform" role="region" aria-label="Platform" hidden>
+        <div class="mega__inner">
+          <div class="mega__intro">
+            <p class="mega__eyebrow">PLATFORM AILEX</p>
+            <p class="mega__heading">Satu platform untuk pekerjaan hukum</p>
+            <p class="mega__lead">Riset, penyusunan dokumen, dan telaah kepatuhan dalam satu ruang kerja.</p>
+            <a class="link mega__all" href="#platform">Lihat semua platform <img src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <ul class="mega__grid mega__grid--3">
+          <li><a class="mega__item" href="#internal-policy-review"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="mega__text"><span class="mega__title">Internal Policy Review <span class="badge mega__badge"><span class="badge__text">Telaah Kepatuhan</span></span></span><span class="mega__desc">Telaah kebijakan internal terhadap regulasi yang berlaku.</span></span></a></li>
+          <li><a class="mega__item" href="#doc-drafting"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="mega__text"><span class="mega__title">Doc Drafting</span><span class="mega__desc">Susun kontrak, memo, dan dokumen perkara berbasis sumber.</span></span></a></li>
+          <li><a class="mega__item" href="#tanya-isu-hukum"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 10.5a3 3 0 1 1 4 2.8c-.6.3-1 .8-1 1.4V15"/><path d="M12 18h.01"/></svg></span><span class="mega__text"><span class="mega__title">Tanya Isu Hukum <span class="badge mega__badge"><span class="badge__text">Agentic AI</span></span></span><span class="mega__desc">Riset bertahap dengan rujukan yang dapat diperiksa.</span></span></a></li>
+          <li><a class="mega__item" href="#ailex-mobile"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><span class="mega__text"><span class="mega__title">AIlex Mobile</span><span class="mega__desc">Pekerjaan hukum tetap berjalan, di mana pun Anda berada.</span></span></a></li>
+          <li><a class="mega__item" href="#vault"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5V7M12 17v-1.5M7 20v1.5M17 20v1.5"/></svg></span><span class="mega__text"><span class="mega__title">Vault</span><span class="mega__desc">Temukan pengetahuan penting dari koleksi dokumen.</span></span></a></li>
+          <li><a class="mega__item" href="#agent-builder"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h4a2 2 0 0 1 2 2v7"/><path d="M15 18h-4a2 2 0 0 1-2-2V9"/></svg></span><span class="mega__text"><span class="mega__title">Agent Builder <span class="badge mega__badge"><span class="badge__text">Segera hadir</span></span></span><span class="mega__desc">Ubah pekerjaan berulang menjadi alur yang konsisten.</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega" id="mega-solutions" role="region" aria-label="Solutions" hidden>
+        <div class="mega__inner">
+          <div class="mega__intro">
+            <p class="mega__eyebrow">SOLUSI</p>
+            <p class="mega__heading">Dibangun untuk setiap tim hukum</p>
+            <p class="mega__lead">Alur kerja yang relevan untuk kebutuhan masing-masing tim.</p>
+            <a class="link mega__all" href="#solutions">Lihat semua solusi <img src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <ul class="mega__grid mega__grid--3">
+          <li><a class="mega__item" href="#solutions" data-segment-link="corporate"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16"/><path d="M15 9h3a2 2 0 0 1 2 2v10"/><path d="M3 21h18M8 7h3M8 11h3M8 15h3"/></svg></span><span class="mega__text"><span class="mega__title">Tim Legal Perusahaan</span><span class="mega__desc">Hadapi perubahan regulasi dengan lebih siap.</span></span></a></li>
+          <li><a class="mega__item" href="#solutions" data-segment-link="lawfirm"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z"/></svg></span><span class="mega__text"><span class="mega__title">Firma Hukum</span><span class="mega__desc">Percepat riset preseden dan penyusunan dokumen klien.</span></span></a></li>
+          <li><a class="mega__item" href="#solutions" data-segment-link="campus"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg></span><span class="mega__text"><span class="mega__title">Kampus</span><span class="mega__desc">Dukung pembelajaran riset hukum bagi mahasiswa.</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega" id="mega-programs" role="region" aria-label="Programs" hidden>
+        <div class="mega__inner">
+          <div class="mega__intro">
+            <p class="mega__eyebrow">PROGRAM</p>
+            <p class="mega__heading">Teknologi hukum untuk dampak lebih luas</p>
+            <p class="mega__lead">Akses AIlex bagi organisasi sosial dan komunitas akademik.</p>
+            <a class="link mega__all" href="#programs">Lihat semua program <img src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <ul class="mega__grid mega__grid--2">
+          <li><a class="mega__item" href="#ailex-for-good"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg></span><span class="mega__text"><span class="mega__title">AIlex for Good</span><span class="mega__desc">Akses gratis bagi organisasi nirlaba dan masyarakat sipil.</span></span></a></li>
+          <li><a class="mega__item" href="#ailex-for-classroom"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg></span><span class="mega__text"><span class="mega__title">AIlex for Classroom</span><span class="mega__desc">Pembelajaran AI yang bertanggung jawab untuk akademisi hukum.</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega" id="mega-resources" role="region" aria-label="Resources" hidden>
+        <div class="mega__inner">
+          <div class="mega__intro">
+            <p class="mega__eyebrow">PUSAT PENGETAHUAN</p>
+            <p class="mega__heading">Panduan praktis, kapan pun dibutuhkan</p>
+            <p class="mega__lead">Pelajari cara memaksimalkan AIlex dalam alur kerja Anda.</p>
+            <a class="link mega__all" href="#resources">Lihat semua panduan <img src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <ul class="mega__grid mega__grid--2">
+          <li><a class="mega__item" href="#pusat-bantuan"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg></span><span class="mega__text"><span class="mega__title">Pusat Bantuan <span class="badge mega__badge"><span class="badge__text">Segera hadir</span></span></span><span class="mega__desc">Panduan penggunaan, tips riset, dan jawaban alur kerja umum.</span></span></a></li>
+          <li><a class="mega__item" href="#video-panduan"><span class="mega__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg></span><span class="mega__text"><span class="mega__title">Video Panduan <span class="badge mega__badge"><span class="badge__text">Segera hadir</span></span></span><span class="mega__desc">Video singkat tentang cara kerja fitur utama AIlex.</span></span></a></li>
+          </ul>
+        </div>
+      </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <!-- Background video: muted + playsinline so it autoplays on iOS/Android; poster = mockup photo (shown until playback / as fallback) -->
+    <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/hero-bg.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/hero-video-sm.mp4" type="video/mp4" media="(max-width: 720px)" />
+      <source src="assets/hero-video.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <button class="hero__video-toggle" type="button" aria-label="Jeda video latar" aria-pressed="false">
+      <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="3" y="2" width="3" height="10" rx="1" fill="currentColor"/><rect x="8" y="2" width="3" height="10" rx="1" fill="currentColor"/></svg>
+      <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2.5v9a.6.6 0 0 0 .9.5l7.2-4.5a.6.6 0 0 0 0-1L4.9 2a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
+    </button>
+    <div class="hero__content">
+      <div class="hero__left">
+        <span class="ailex-logo" role="img" aria-label="AIlex">
+          <img class="ailex-logo__group" src="assets/ailex-logo-group.svg" width="93.7383" height="30.4357" alt="" />
+          <img class="ailex-logo__vector" src="assets/ailex-logo-vector.svg" width="7.27451" height="7.2745" alt="" />
+          <img class="ailex-logo__vector1" src="assets/ailex-logo-vector1.svg" width="12.1416" height="13.5744" alt="" />
+          <img class="ailex-logo__group1" src="assets/ailex-logo-group1.svg" width="30.8306" height="30.7287" alt="" />
+        </span>
+        <h1 class="hero__title">Tangani setiap urusan hukum <br />dengan langkah yang lebih pasti</h1>
+      </div>
+      <div class="hero__right">
+        <p class="hero__lead">Lakukan riset, susun dokumen, dan telaah pekerjaan hukum dengan Agentic AI yang berlandaskan sumber hukum Indonesia terkurasi serta rujukan yang dapat Anda verifikasi.</p>
+        <div class="hero__actions">
+          <a class="btn btn--yellow" href="#">Coba Gratis <img src="assets/arrow-right-navy.svg" width="20" height="20" alt="" /></a>
+          <a class="btn btn--outline" href="#platform">Kenali Platform AIlex <img src="assets/arrow-right-white.svg" width="20" height="20" alt="" /></a>
+        </div>
+        <p class="hero__note">Didukung 25+ tahun kurasi konten hukum Indonesia</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUSTED ============ -->
+  <section class="trusted">
+    <div class="container trusted__inner">
+      <div class="trusted__text">
+        <p class="eyebrow">DIPERCAYA PRAKTISI HUKUM INDONESIA</p>
+        <p class="trusted__number">1,600+</p>
+        <p class="body-lg">Organisasi di seluruh Indonesia mempercayakan pekerjaan hukum penting kepada AIlex, mulai dari firma hukum dan tim legal perusahaan hingga fakultas hukum terkemuka.</p>
+        <p class="trusted__note">Rincian firma hukum, tim legal perusahaan, dan universitas: placeholder; perlu konfirmasi Marketing</p>
+      </div>
+      <div class="logo-wall">
+        <div class="logo-col logo-col--fixed">
+          <img loading="lazy" decoding="async" src="assets/logo-adaro.png" style="width:30px;height:40px" alt="Adaro" />
+          <img loading="lazy" decoding="async" src="assets/logo-pama-persada.png" style="width:40px;height:40px" alt="Pama Persada" />
+          <img loading="lazy" decoding="async" src="assets/logo-ui.png" style="width:40px;height:40px" alt="Universitas Indonesia" />
+        </div>
+        <div class="logo-col">
+          <img loading="lazy" decoding="async" src="assets/logo-pocari-sweat.png" style="width:40px;height:40px" alt="Pocari Sweat" />
+          <img loading="lazy" decoding="async" src="assets/logo-ahp.png" style="width:124px;height:40px" alt="Assegaf Hamzah &amp; Partners" />
+          <img loading="lazy" decoding="async" src="assets/logo-undip.png" style="width:40px;height:40px" alt="Universitas Diponegoro" />
+        </div>
+        <div class="logo-col logo-col--fixed">
+          <img loading="lazy" decoding="async" class="r6" src="assets/logo-pertamina-patra-niaga.png" style="width:71px;height:40px" alt="Pertamina Patra Niaga" />
+          <img loading="lazy" decoding="async" src="assets/logo-watsons.png" style="width:40px;height:40px" alt="Watsons" />
+          <img loading="lazy" decoding="async" src="assets/logo-ugm.png" style="width:40px;height:40px" alt="Universitas Gadjah Mada" />
+        </div>
+        <div class="logo-col logo-col--fixed">
+          <img loading="lazy" decoding="async" src="assets/logo-united-tractors.png" style="width:40px;height:40px" alt="United Tractors" />
+          <img loading="lazy" decoding="async" class="r6" src="assets/logo-deheng-arko.png" style="width:40px;height:40px" alt="Deheng Arko" />
+          <img loading="lazy" decoding="async" src="assets/logo-uii.png" style="width:40px;height:40px" alt="Universitas Islam Indonesia" />
+        </div>
+        <div class="logo-col">
+          <img loading="lazy" decoding="async" src="assets/logo-jasa-marga.png" style="width:124px;height:40px" alt="Jasa Marga" />
+          <img loading="lazy" decoding="async" class="r6" src="assets/logo-ssek.png" style="width:70px;height:40px" alt="SSEK Law Firm" />
+          <img loading="lazy" decoding="async" class="r6" src="assets/logo-deloitte-legal.png" style="width:40px;height:40px" alt="Deloitte Legal" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PLATFORM ============ -->
+  <section class="section" id="platform">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">ALUR KERJA HUKUM</p>
+        <h2 class="h4">Satu platform untuk menuntaskan <br />pekerjaan hukum yang paling penting</h2>
+        <p class="body-lg section-head__lead" style="max-width:518px">Lanjutkan pekerjaan dari riset ke penyusunan dokumen dan telaah kepatuhan tanpa kehilangan konteks atau berpindah aplikasi.</p>
+      </header>
+
+      <div class="platform">
+        <div class="platform__top">
+          <!-- Internal policy review -->
+          <article class="pcard pcard--feature" id="internal-policy-review">
+            <div class="pcard__head">
+              <span class="overline">INTERNAL POLICY REVIEW</span>
+              <span class="badge"><span class="badge__text">Telaah Kepatuhan</span></span>
+            </div>
+            <div class="pcard__feature-body">
+              <div class="pcard__copy">
+                <h3 class="title-1">Periksa setiap klausul berdasarkan regulasi yang berlaku</h3>
+                <p class="body-sm">AIlex membantu menemukan potensi ketidaksesuaian, menjelaskan risikonya, dan menunjukkan pasal yang menjadi dasar setiap temuan.</p>
+              </div>
+              <div class="compliance-shot">
+                <div class="compliance-shot__inner"><img loading="lazy" decoding="async" src="assets/platform-compliance.png" alt="Tampilan Telaah Kepatuhan AIlex" /></div>
+              </div>
+              <img loading="lazy" decoding="async" class="compliance-gif" src="assets/gif.svg" width="32" height="32" alt="" />
+              <!-- Floating composition (positions from design, relative to this body) -->
+              <img loading="lazy" decoding="async" class="compliance-btn" src="assets/platform-button.png" alt="" />
+              <img loading="lazy" decoding="async" class="compliance-connector" src="assets/platform-connector.svg" width="111" height="229.682" alt="" />
+              <div class="compliance-sources"><div class="compliance-sources__clip"><img loading="lazy" decoding="async" src="assets/platform-sources.png" alt="Pilihan sumber: Peraturan, Putusan, Internal Document" /></div></div>
+            </div>
+            <a class="link" href="#">Kenali Compliance Intelligence <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </article>
+
+          <div class="platform__stack">
+            <!-- Doc drafting -->
+            <article class="pcard pcard--split" id="doc-drafting" style="height:471px">
+              <div class="pcard__head"><span class="overline">DOC DRAFTING</span></div>
+              <div class="pcard__split">
+                <div class="pcard__split-text">
+                  <div class="pcard__copy">
+                    <h3 class="title-1">Susun dokumen bersama tim dengan sumber yang tetap terhubung</h3>
+                    <p class="body-sm">Susun kontrak, memo, dan dokumen perkara dengan AI yang berlandaskan sumber, lalu telaah bersama tim dalam satu ruang kerja.</p>
+                  </div>
+                  <a class="link" href="#">Lihat selengkapnya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+                </div>
+                <div class="collage">
+                  <div class="collage__doc" style="--b:7px"><div class="collage__doc-inner"><img loading="lazy" decoding="async" src="assets/platform-doc.png" alt="" /></div></div>
+                  <div class="collage__lang" style="left:38.1px;top:262px"><div class="collage__lang-inner"><img loading="lazy" decoding="async" src="assets/platform-pilih-bahasa.png" alt="" /></div></div>
+                  <div class="collage__memo"><div class="collage__memo-inner"><img loading="lazy" decoding="async" src="assets/platform-memo-popup.png" alt="" /></div></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tanya isu hukum -->
+            <article class="pcard pcard--split" id="tanya-isu-hukum">
+              <div class="pcard__head">
+                <span class="overline">TANYA ISU HUKUM</span>
+                <span class="badge"><span class="badge__text">Agentic AI</span></span>
+              </div>
+              <div class="pcard__split" style="height:375px;flex:none;align-items:flex-start">
+                <div class="pcard__split-text">
+                  <div class="pcard__copy">
+                    <h3 class="title-1">Lebih dari sekadar pencarian dengan Agentic AI Legal Research</h3>
+                    <p class="body-sm">AIlex memetakan riset secara bertahap, menelusuri dasar hukum yang relevan, lalu merangkum temuan dari sumber hukum Indonesia terkurasi. Setiap kesimpulan dilengkapi rujukan yang dapat Anda periksa.</p>
+                  </div>
+                  <a class="link" href="#">Lihat selengkapnya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+                </div>
+                <div class="collage">
+                  <div class="collage__doc" style="--b:10px"><div class="collage__doc-inner"><img loading="lazy" decoding="async" src="assets/platform-doc.png" alt="" /></div></div>
+                  <div class="collage__lang" style="left:35.1px;top:260px"><div class="collage__lang-inner"><img loading="lazy" decoding="async" src="assets/platform-pilih-bahasa.png" alt="" /></div></div>
+                  <div class="collage__memo"><div class="collage__memo-inner"><img loading="lazy" decoding="async" src="assets/platform-memo-popup.png" alt="" /></div></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="platform__bottom">
+          <article class="pcard pcard--mini" id="ailex-mobile">
+            <div class="pcard__mini-top">
+              <div class="pcard__head"><span class="overline">AILEX MOBILE</span></div>
+              <h3 class="title-1">Pekerjaan hukum tetap berjalan, di mana pun Anda berada</h3>
+            </div>
+            <a class="link" href="#">Lihat selengkapnya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </article>
+          <article class="pcard pcard--mini" id="vault">
+            <div class="pcard__mini-top">
+              <div class="pcard__head"><span class="overline">VAULT</span></div>
+              <h3 class="title-1">Temukan pengetahuan penting dari koleksi dokumen</h3>
+            </div>
+            <a class="link" href="#">Lihat selengkapnya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </article>
+          <article class="pcard pcard--mini pcard--mini-gap" id="agent-builder">
+            <div class="pcard__head">
+              <span class="overline">AGENT BUILDER</span>
+              <span class="badge"><span class="badge__text">Segera hadir</span></span>
+            </div>
+            <h3 class="title-1">Ubah pekerjaan hukum berulang menjadi alur yang konsisten</h3>
+            <a class="link" href="#">Lihat selengkapnya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEGMENTS ============ -->
+  <section class="section segments" id="solutions">
+    <div class="segments__blur segments__blur--left" aria-hidden="true"></div>
+    <div class="segments__blur segments__blur--right" aria-hidden="true"></div>
+    <div class="container segments__inner">
+      <header class="section-head">
+        <p class="eyebrow">SOLUSI UNTUK PROFESIONAL HUKUM</p>
+        <h2 class="h4">Dibangun mengikuti cara kerja setiap tim hukum</h2>
+        <p class="body-lg">Tiga kebutuhan tim, masing-masing dengan alur kerja yang relevan.</p>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Pilih jenis tim">
+        <button class="tab is-active" role="tab" id="tab-corporate" aria-selected="true" aria-controls="segment-panel" data-segment="corporate">Tim Legal Perusahaan</button>
+        <button class="tab" role="tab" id="tab-lawfirm" aria-selected="false" aria-controls="segment-panel" data-segment="lawfirm" tabindex="-1">Firma Hukum</button>
+        <button class="tab" role="tab" id="tab-campus" aria-selected="false" aria-controls="segment-panel" data-segment="campus" tabindex="-1">Kampus</button>
+      </div>
+
+      <div class="segment-panel" id="segment-panel" role="tabpanel" aria-labelledby="tab-corporate">
+        <div class="segment-panel__text">
+          <div class="segment-panel__top">
+            <h3 class="title-2" data-field="title">Hadapi perubahan regulasi dengan lebih siap</h3>
+            <ol class="steps" data-field="steps">
+              <li><span class="steps__num"><img loading="lazy" decoding="async" src="assets/number-one.svg" width="14" height="14" alt="1" /></span><span>Pantau perubahan yang relevan</span></li>
+              <li><span class="steps__num"><img loading="lazy" decoding="async" src="assets/number-two.svg" width="14" height="14" alt="2" /></span><span>Petakan dampaknya bagi bisnis</span></li>
+              <li><span class="steps__num"><img loading="lazy" decoding="async" src="assets/number-three.svg" width="14" height="14" alt="3" /></span><span>Siapkan arahan pemangku kepentingan</span></li>
+            </ol>
+          </div>
+          <a class="link" href="#" data-field="link"><span>Lihat solusi untuk tim legal perusahaan</span> <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+        </div>
+        <div class="segment-panel__visual">
+          <div class="segment-shot"><div class="segment-shot__clip"><img loading="lazy" decoding="async" src="assets/segments-screenshot.png" alt="Tampilan Tanya Isu Hukum di AIlex" /></div></div>
+          <img loading="lazy" decoding="async" class="segment-gif" src="assets/gif.svg" width="32" height="32" alt="" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECURITY ============ -->
+  <section class="section" id="security">
+    <div class="container">
+      <header class="section-head section-head--left">
+        <p class="eyebrow">KEAMANAN DAN PRIVASI</p>
+        <h2 class="h4">Data hukum Anda, terlindungi sejak awal</h2>
+        <p class="body-lg">Lapisan keamanan yang dirancang untuk melindungi informasi penting yang ditangani tim Anda setiap hari.</p>
+      </header>
+      <div class="security">
+        <div class="security__visual">
+          <div class="security__shot"><img loading="lazy" decoding="async" src="assets/security-illustration.png" alt="Ilustrasi keamanan data AIlex" /></div>
+          <img loading="lazy" decoding="async" class="security__gif" src="assets/gif.svg" width="32" height="32" alt="" />
+          <img loading="lazy" decoding="async" class="security__logo" src="assets/ailex-logo-default.png" alt="AIlex" />
+        </div>
+        <div class="security__col">
+          <div class="info-card" style="width:336px"><h3 class="title-2">ISO/IEC 27001:2022</h3><p class="body-sm">Pengelolaan keamanan informasi yang terstruktur.</p></div>
+          <div class="info-card"><h3 class="title-2">Enkripsi Data</h3><p class="body-sm">Perlindungan data saat dikirim dan disimpan.</p></div>
+        </div>
+        <div class="security__col security__col--grow">
+          <div class="info-card" style="width:336px"><h3 class="title-2">UU PDP Indonesia</h3><p class="body-sm">Kontrol privasi yang mengacu pada ketentuan Indonesia.</p></div>
+          <div class="info-card"><h3 class="title-2">SOC 2</h3><p class="body-sm">Kontrol operasional untuk layanan yang aman.</p></div>
+        </div>
+      </div>
+      <div class="center-link"><a class="link" href="#">Pelajari keamanan lebih lanjut <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a></div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAM ============ -->
+  <section class="section section--gap52" id="programs">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">PROGRAM AILEX</p>
+        <h2 class="h4">Membuka akses teknologi hukum <br />tepercaya untuk dampak yang lebih luas</h2>
+        <p class="body-lg">Mendukung organisasi berdampak dan calon profesional hukum agar <br />dapat memanfaatkan AIlex secara tepat dan bertanggung jawab.</p>
+      </header>
+
+      <div class="programs">
+        <div class="program" id="ailex-for-good">
+          <div class="program__text">
+            <div class="program__top">
+              <div class="program__copy">
+                <h3 class="title-2">AIlex for Good</h3>
+                <p class="body-sm">Akses AIlex gratis bagi organisasi nirlaba dan masyarakat sipil yang bekerja untuk keadilan dan dampak sosial.</p>
+              </div>
+              <div class="minis">
+                <div class="mini mini--row">
+                  <div class="mini__col">
+                    <p class="mini__bold">Akses Program AIlex</p>
+                    <ul class="mini__checks">
+                      <li><img loading="lazy" decoding="async" src="assets/check-circle.svg" width="8" height="8" alt="" />LBH</li>
+                      <li><img loading="lazy" decoding="async" src="assets/check-circle.svg" width="8" height="8" alt="" />Org. Perlindungan HAM</li>
+                      <li><img loading="lazy" decoding="async" src="assets/check-circle.svg" width="8" height="8" alt="" />Lembaga Pers</li>
+                    </ul>
+                  </div>
+                  <span class="mini__free">Free</span>
+                </div>
+                <div class="mini mini--search">
+                  <div class="mini__searchbar"><img loading="lazy" decoding="async" src="assets/magnifying-glass-xs.svg" width="10" height="10" alt="" /><span>Riset peraturan, putusan..</span></div>
+                  <div class="mini__items">
+                    <div class="mini__item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/file-text.svg" width="8" height="8" alt="" /></span><span>UU No.11 Tahun 2000</span></div>
+                    <div class="mini__item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/file-text.svg" width="8" height="8" alt="" /></span><span>Putusan MA No.123/K/Pdt</span></div>
+                  </div>
+                </div>
+                <div class="mini mini--stat">
+                  <div class="mini__stack"><p class="mini__bold">Dampak Program</p><p>Memperluas akses teknologi hukum.</p></div>
+                  <div class="mini__item mini__item--top"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/graph.svg" width="8" height="8" alt="" /></span><div class="mini__stack mini__stack--2"><p class="mini__bold">50+</p><p>Organisasi Mitra</p></div></div>
+                </div>
+              </div>
+            </div>
+            <a class="link" href="#">Kenali AIlex for Good <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <div class="program__visual">
+            <div class="program__shot">
+              <div class="program__clip"><img loading="lazy" decoding="async" style="height:100%;left:0.07%;top:0;width:119.37%" src="assets/program-screenshot-a.png" alt="" /></div>
+              <div class="program__clip"><img loading="lazy" decoding="async" style="height:110.02%;left:0;top:-0.1%;width:100%" src="assets/platform-compliance.png" alt="Tampilan beranda AIlex" /></div>
+            </div>
+            <img loading="lazy" decoding="async" class="program__gif" src="assets/gif.svg" width="32" height="32" alt="" />
+          </div>
+        </div>
+
+        <div class="program program--reverse" id="ailex-for-classroom">
+          <div class="program__visual program__visual--mirror">
+            <div class="program__shot">
+              <div class="program__clip"><img loading="lazy" decoding="async" style="height:127.5%;left:-2.64%;top:-3.24%;width:106.52%" src="assets/platform-compliance.png" alt="Tampilan beranda AIlex" /></div>
+            </div>
+            <img loading="lazy" decoding="async" class="program__gif" src="assets/gif.svg" width="32" height="32" alt="" />
+          </div>
+          <div class="program__text">
+            <div class="program__top">
+              <div class="program__copy">
+                <h3 class="title-2">AIlex for Classroom</h3>
+                <p class="body-sm">Akses AIlex dan pembelajaran AI yang bertanggung jawab bagi mahasiswa serta komunitas akademik hukum di Indonesia.</p>
+              </div>
+              <div class="minis">
+                <div class="mini mini--row" style="height:81px">
+                  <div class="mini__col mini__col--grow">
+                    <div class="mini__stack"><p class="mini__bold">Akses Kampus</p><p>Akses untuk kebutuhan pembelajaran.</p></div>
+                    <img loading="lazy" decoding="async" class="mini__divider" src="assets/divider-line.svg" width="145" height="0.5" alt="" />
+                    <ul class="mini__checks">
+                      <li><img loading="lazy" decoding="async" src="assets/check-circle.svg" width="8" height="8" alt="" />Sumber terverifikasi</li>
+                      <li><img loading="lazy" decoding="async" src="assets/check-circle.svg" width="8" height="8" alt="" />Referensi Akademik yang jelas</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mini mini--search">
+                  <div class="mini__searchbar"><img loading="lazy" decoding="async" src="assets/magnifying-glass-xs.svg" width="10" height="10" alt="" /><span>Studi kasus, analisis, riset..</span></div>
+                  <div class="mini__items">
+                    <div class="mini__item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/play.svg" width="8" height="8" alt="" /></span><span>Studi kasus &amp; analisis</span></div>
+                    <div class="mini__item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/file-text.svg" width="8" height="8" alt="" /></span><span>Latihan riset hukum</span></div>
+                  </div>
+                </div>
+                <div class="mini mini--stat">
+                  <div class="mini__stack"><p class="mini__bold">AI Bertanggung Jawab</p><p>Penerapan AI sesuai kaidah akademik.</p></div>
+                  <div class="mini__item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/graph.svg" width="8" height="8" alt="" /></span><p class="mini__bold">Mahasiswa dan Akademisi</p></div>
+                </div>
+              </div>
+            </div>
+            <a class="link" href="#">Kenali AIlex for Classroom <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESOURCES ============ -->
+  <section class="section" id="resources">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">PUSAT PENGETAHUAN AILEX</p>
+        <h2 class="h4">Panduan praktis, kapan pun <br />Anda membutuhkannya</h2>
+        <p class="body-lg">Temukan jawaban cepat atau ikuti panduan langkah demi langkah <br />untuk menggunakan setiap alur kerja AIlex dengan lebih optimal.</p>
+      </header>
+      <div class="resources">
+        <article class="rcard" id="pusat-bantuan">
+          <div class="rcard__text">
+            <div class="rcard__top">
+              <div class="rcard__title-row">
+                <h3 class="title-2">Pusat <br />Bantuan</h3>
+                <span class="badge"><span class="badge__text">Segera hadir</span></span>
+              </div>
+              <p class="body-sm">Temukan panduan penggunaan, tips riset, dan jawaban untuk alur kerja AIlex yang umum.</p>
+            </div>
+            <a class="link" href="#">Buka pusat bantuan <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <div class="help-panel">
+            <div class="help-item"><img loading="lazy" decoding="async" src="assets/magnifying-glass.svg" width="12" height="12" alt="" /><span class="help-item__placeholder">Search AIlex Guide</span></div>
+            <div class="help-item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/number-one-sm.svg" width="8" height="8" alt="" /></span><div class="help-item__text"><b>Getting Started</b><span>Account, access, and first research</span></div></div>
+            <div class="help-item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/number-two-sm.svg" width="8" height="8" alt="" /></span><div class="help-item__text"><b>Reviewing sources</b><span>References, articles, and verification</span></div></div>
+            <div class="help-item"><span class="mini__ico"><img loading="lazy" decoding="async" src="assets/number-three-sm.svg" width="8" height="8" alt="" /></span><div class="help-item__text"><b>My Workspace</b><span>Drafting and team collaboration</span></div></div>
+          </div>
+        </article>
+        <article class="rcard" id="video-panduan" style="height:282px">
+          <div class="rcard__text">
+            <div class="rcard__top">
+              <div class="rcard__title-row">
+                <h3 class="title-2">Video <br />Panduan</h3>
+                <span class="badge"><span class="badge__text">Segera hadir</span></span>
+              </div>
+              <p class="body-sm">Ikuti video panduan singkat dan lihat langsung cara kerja fitur utama AIlex.</p>
+            </div>
+            <a class="link" href="#">Lihat video panduan <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+          <div class="video-panel">
+            <div class="video-panel__shot"><div class="video-panel__clip"><img loading="lazy" decoding="async" src="assets/resources-video.png" alt="Tutorial Hukumonline Pro Intelligence" /></div></div>
+            <img loading="lazy" decoding="async" class="video-panel__gif" src="assets/gif.svg" width="32" height="32" alt="" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CUSTOMERS ============ -->
+  <section class="section customers" id="customers">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">CERITA PENGGUNA</p>
+        <h2 class="h4">Dipercaya oleh para profesional <br />yang menggunakannya</h2>
+        <p class="body-lg">Simak bagaimana AIlex membantu profesional hukum menemukan <br />jawaban lebih cepat dan mengambil keputusan dengan lebih yakin.</p>
+      </header>
+      <div class="testimonials">
+        <article class="tcard tcard--video">
+          <!-- data-video-id: DUMMY YouTube video (Big Buck Bunny, Blender Foundation). Ganti dengan ID video testimoni asli. -->
+          <button class="tvideo" type="button" aria-haspopup="dialog" aria-controls="video-dialog" data-video-id="aqz-KE-bpKQ" data-video-title="Video testimoni Sylvia Marisa Mauren" aria-label="Putar video testimoni Sylvia Marisa Mauren">
+            <img loading="lazy" decoding="async" class="tvideo__bg" src="assets/customer-video.png" alt="" />
+            <span class="tvideo__overlay"></span>
+            <img loading="lazy" decoding="async" class="tvideo__play" src="assets/play-circle.svg" width="32" height="32" alt="" />
+          </button>
+          <div class="tcard__body">
+            <div class="tcard__quote">
+              <img loading="lazy" decoding="async" src="assets/quote-1.svg" width="26" height="19" alt="" />
+              <blockquote><p><b>Langsung Memuat Pasal yang Dibutuhkan.</b><br />Fitur ini sangat membantu. Saya bisa mengajukan pertanyaan lanjutan dengan mudah, lalu langsung diarahkan ke pasal dan halaman yang saya butuhkan.</p></blockquote>
+            </div>
+            <div class="tcard__footer">
+              <div class="person person--stack">
+                <img loading="lazy" decoding="async" class="person__avatar" src="assets/avatar-1.png" width="50" height="50" alt="" />
+                <div class="person__meta person__meta--gap8"><b>Sylvia Marisa Mauren</b><span>Partner, <br />Harvardy, Marieta &amp; Mauren</span></div>
+              </div>
+              <a class="link" href="#">Baca cerita selengkapnya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+            </div>
+          </div>
+        </article>
+        <div class="testimonials__col">
+          <article class="tcard">
+            <div class="tcard__quote">
+              <img loading="lazy" decoding="async" src="assets/quote-2.svg" width="26" height="19" alt="" />
+              <blockquote><p><b>Mudah Cari Tahu Soal Kewajiban dalam Peraturan.</b><br />Dengan AIlex, saya dapat langsung menanyakan kewajiban dan sanksi dalam suatu regulasi. Jawabannya menunjukkan pasal dan halaman yang tepat. Sederhana dan praktis.</p></blockquote>
+            </div>
+            <div class="person">
+              <img loading="lazy" decoding="async" class="person__avatar" src="assets/avatar-2.png" width="50" height="50" alt="" />
+              <div class="person__meta"><b>Sylvia Marisa Mauren</b><span>Director of Corporate Affairs, <br />PT Ecom Consulting (EF English First Indonesia)</span></div>
+            </div>
+          </article>
+          <article class="tcard">
+            <div class="tcard__quote">
+              <img loading="lazy" decoding="async" src="assets/quote-3.svg" width="26" height="19" alt="" />
+              <blockquote><p><b>Riset Hukum Jadi Lebih Cepat dan Terarah.</b><br />AIlex sangat membantu proses riset hukum. Saya dapat menemukan peraturan yang relevan, memahami konteksnya, serta menelusuri sumber rujukan dengan lebih mudah tanpa harus berpindah platform.</p></blockquote>
+            </div>
+            <div class="person">
+              <img loading="lazy" decoding="async" class="person__avatar" src="assets/avatar-3.png" width="50" height="50" alt="" />
+              <div class="person__meta"><b>Aditya Pratama</b><span>Legal Research Specialist <br />PT Cakra Konsultan Hukum</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ USE CASES ============ -->
+  <section class="section">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">AILEX DALAM PRAKTIK</p>
+        <h2 class="h4">Lihat bagaimana tim hukum menggunakan AIlex</h2>
+        <p class="body-lg">Cerita terbaru dari pengguna AIlex sedang kami siapkan.</p>
+      </header>
+      <div class="usecases">
+        <article class="ucard">
+          <button class="ucard__thumb" type="button" aria-haspopup="dialog" aria-controls="video-dialog" data-video-id="aqz-KE-bpKQ" aria-label="Putar video: Cara [Nama Firma Hukum] Memangkas Waktu Riset Preseden">
+            <img loading="lazy" decoding="async" class="ucard__bg" src="assets/usecase-thumb.png" alt="" /><img loading="lazy" decoding="async" class="ucard__play" src="assets/play-circle.svg" width="32" height="32" alt="" />
+          </button>
+          <div class="ucard__body">
+            <div class="ucard__top">
+              <span class="badge"><span class="badge__text">Firma Hukum</span></span>
+              <h3 class="subtitle">Cara [Nama Firma Hukum] Memangkas Waktu Riset Preseden <br />&#8203;</h3>
+            </div>
+            <a class="link" href="#">Tonton ceritanya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+        </article>
+        <article class="ucard">
+          <button class="ucard__thumb" type="button" aria-haspopup="dialog" aria-controls="video-dialog" data-video-id="aqz-KE-bpKQ" aria-label="Putar video: Cara Tim Legal [Nama Perusahaan] Memantau Perubahan Regulasi Lebih Cepat">
+            <img loading="lazy" decoding="async" class="ucard__bg" src="assets/usecase-thumb.png" alt="" /><img loading="lazy" decoding="async" class="ucard__play" src="assets/play-circle.svg" width="32" height="32" alt="" />
+          </button>
+          <div class="ucard__body">
+            <div class="ucard__top">
+              <span class="badge"><span class="badge__text">Tim Legal Perusahaan</span></span>
+              <h3 class="subtitle">Cara Tim Legal [Nama Perusahaan] Memantau Perubahan Regulasi Lebih Cepat</h3>
+            </div>
+            <a class="link" href="#">Tonton ceritanya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+        </article>
+        <article class="ucard">
+          <button class="ucard__thumb" type="button" aria-haspopup="dialog" aria-controls="video-dialog" data-video-id="aqz-KE-bpKQ" aria-label="Putar video: Cara [Nama Universitas] Mengajarkan Riset Hukum dengan AIlex">
+            <img loading="lazy" decoding="async" class="ucard__bg" src="assets/usecase-thumb.png" alt="" /><img loading="lazy" decoding="async" class="ucard__play" src="assets/play-circle.svg" width="32" height="32" alt="" />
+          </button>
+          <div class="ucard__body">
+            <div class="ucard__top">
+              <span class="badge"><span class="badge__text">Kampus</span></span>
+              <h3 class="subtitle">Cara [Nama Universitas] Mengajarkan Riset Hukum dengan AIlex</h3>
+            </div>
+            <a class="link" href="#">Tonton ceritanya <img loading="lazy" decoding="async" src="assets/arrow-right-blue.svg" width="20" height="20" alt="" /></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta">
+    <img loading="lazy" decoding="async" class="cta__gradient" src="assets/cta-gradient.png" alt="" />
+    <div class="cta__fade" aria-hidden="true"></div>
+    <div class="cta__card">
+      <img loading="lazy" decoding="async" class="cta__bg" src="assets/cta-background.svg" width="2528" height="1456.1" alt="" />
+      <div class="cta__shot cta__shot--1"><div class="cta__clip"><img loading="lazy" decoding="async" style="height:124.53%;top:-0.25%" src="assets/cta-screenshot-1.png" alt="" /></div></div>
+      <div class="cta__shot cta__shot--2"><div class="cta__clip"><img loading="lazy" decoding="async" style="height:112.78%;top:-0.05%" src="assets/cta-screenshot-2.png" alt="" /></div></div>
+      <div class="cta__content">
+        <div class="cta__row">
+          <div class="cta__text">
+            <span class="ailex-logo" role="img" aria-label="AIlex">
+              <img loading="lazy" decoding="async" class="ailex-logo__group" src="assets/ailex-logo-group.svg" width="93.7383" height="30.4357" alt="" />
+              <img loading="lazy" decoding="async" class="ailex-logo__vector" src="assets/ailex-logo-vector.svg" width="7.27451" height="7.2745" alt="" />
+              <img loading="lazy" decoding="async" class="ailex-logo__vector1" src="assets/ailex-logo-vector1.svg" width="12.1416" height="13.5744" alt="" />
+              <img loading="lazy" decoding="async" class="ailex-logo__group1" src="assets/ailex-logo-group1.svg" width="30.8306" height="30.7287" alt="" />
+            </span>
+            <p class="cta__title">Temukan jawaban hukumnya. Ambil keputusan <br />dengan lebih pasti</p>
+          </div>
+          <a class="btn btn--yellow" href="#">Coba Sekarang <img loading="lazy" decoding="async" src="assets/arrow-right-navy-cta.svg" width="20" height="20" alt="" /></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ VIDEO DIALOG (YouTube, privacy-enhanced embed) ============ -->
+<dialog class="video-dialog" id="video-dialog" aria-label="Video testimoni">
+  <div class="video-dialog__box">
+    <button class="video-dialog__close" type="button" aria-label="Tutup video">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="video-dialog__frame"><!-- iframe is injected on open and removed on close (stops playback) --></div>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

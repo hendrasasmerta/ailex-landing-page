@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="NumberOne">
+<g id="Vector">
+<use xlink:href="#stroke0_0_110" fill="#051BA7"/>
+<use xlink:href="#stroke0_0_110" fill="url(#paint0_radial_0_110)" fill-opacity="0.6"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_110" cx="0" cy="0" r="1" gradientTransform="matrix(-2.21647 -6.34367 2.53422 -5.35947 4.84728 6.875)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9025CF"/>
+<stop offset="0.93838" stop-color="#180C41"/>
+</radialGradient>
+<path id="stroke0_0_110" d="M4.625 1.5V6.5C4.625 6.59946 4.58549 6.69484 4.51516 6.76516C4.44484 6.83549 4.34946 6.875 4.25 6.875C4.15054 6.875 4.05516 6.83549 3.98483 6.76516C3.91451 6.69484 3.875 6.59946 3.875 6.5V2.16219L3.19281 2.57156C3.10762 2.62057 3.0066 2.63418 2.91147 2.60946C2.81635 2.58473 2.73474 2.52365 2.6842 2.43936C2.63365 2.35507 2.61822 2.2543 2.64123 2.15875C2.66423 2.0632 2.72382 1.98049 2.80719 1.92844L4.05719 1.17844C4.11409 1.14433 4.17902 1.12592 4.24536 1.1251C4.3117 1.12428 4.37707 1.14107 4.43479 1.17376C4.49252 1.20646 4.54054 1.25388 4.57396 1.31119C4.60737 1.36851 4.62499 1.43366 4.625 1.5Z"/>
+</defs>
+</svg>

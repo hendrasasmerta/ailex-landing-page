@@ -2,16 +2,24 @@
 (function () {
   // ----- Segment tabs -----
   // Copy for "Tim Legal Perusahaan" comes from the Figma design.
-  // The design only contains content for that tab; the other two reuse it
-  // until Marketing provides their copy (TODO).
+  // The other two tabs use draft copy until Marketing provides the final text.
   var SEGMENTS = {
     corporate: {
       title: "Hadapi perubahan regulasi dengan lebih siap",
       steps: ["Pantau perubahan yang relevan", "Petakan dampaknya bagi bisnis", "Siapkan arahan pemangku kepentingan"],
       link: "Lihat solusi untuk tim legal perusahaan"
     },
-    lawfirm: null, // TODO: copy for "Firma Hukum"
-    campus: null   // TODO: copy for "Kampus"
+    // DRAFT copy (not in Figma) — perlu konfirmasi Marketing
+    lawfirm: {
+      title: "Percepat riset dan penyusunan dokumen untuk klien",
+      steps: ["Telusuri preseden dan putusan terkait", "Susun memo dan draf berbasis sumber", "Tinjau bersama tim sebelum dikirim"],
+      link: "Lihat solusi untuk firma hukum"
+    },
+    campus: {
+      title: "Bekali mahasiswa dengan keterampilan riset hukum",
+      steps: ["Ajarkan cara menelusuri peraturan", "Latih analisis kasus dengan sumber tepercaya", "Diskusikan temuan bersama di kelas"],
+      link: "Lihat solusi untuk kampus"
+    }
   };
 
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
@@ -24,7 +32,7 @@
     panel.classList.remove("is-switching");
     void panel.offsetWidth; // restart the CSS animation
     panel.classList.add("is-switching");
-    if (!data) return; // TODO copy not available yet → keep current content
+    if (!data) return;
     panel.querySelector('[data-field="title"]').textContent = data.title;
     var items = panel.querySelectorAll('[data-field="steps"] li > span:last-child');
     data.steps.forEach(function (text, i) { if (items[i]) items[i].textContent = text; });
@@ -68,7 +76,6 @@
   var GROUPS = [
     [".hero__left, .hero__right", "up", 150],
     [".trusted__text", "up", 0],
-    [".logo-col", "up", 90],
     [".section-head", "up", 0],
     [".pcard", "up", 110],
     [".tabs", "up", 0],
@@ -124,6 +131,46 @@
       el.classList.remove("is-visible");
     }
   });
+})();
+
+// ----- Logo wall: logos start scattered, then fly into their grid slots on scroll -----
+(function () {
+  var wall = document.querySelector(".logo-wall");
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!wall || reduce || !("IntersectionObserver" in window)) return; // logos stay in place
+
+  var logos = Array.prototype.slice.call(wall.querySelectorAll("img"));
+
+  // Push each logo outward from the wall's centre (plus a little sideways jitter),
+  // so the "assemble" reads as everything converging into the grid
+  function scatter() {
+    var w = wall.getBoundingClientRect();
+    var cx = w.left + w.width / 2, cy = w.top + w.height / 2;
+    logos.forEach(function (img, i) {
+      var r = img.getBoundingClientRect();
+      var dx = r.left + r.width / 2 - cx, dy = r.top + r.height / 2 - cy;
+      var len = Math.hypot(dx, dy);
+      var ang = len < 8 ? Math.random() * Math.PI * 2 : Math.atan2(dy, dx);
+      ang += (Math.random() - 0.5) * 0.9;           // ±~25° wobble
+      var dist = 110 + Math.random() * 130;          // 110–240px out
+      img.style.setProperty("--sx", Math.round(Math.cos(ang) * dist) + "px");
+      img.style.setProperty("--sy", Math.round(Math.sin(ang) * dist * 0.75) + "px");
+      img.style.setProperty("--sr", Math.round((Math.random() - 0.5) * 70) + "deg");
+      img.style.setProperty("--sd", Math.round(Math.random() * 280 + i * 25) + "ms");
+    });
+  }
+
+  scatter();
+  wall.classList.add("is-scattered");
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting && entry.boundingClientRect.top > 0) return;
+      wall.classList.add("is-assembled");
+      io.disconnect();
+    });
+  }, { rootMargin: "0px 0px -15% 0px", threshold: 0.35 });
+  io.observe(wall);
 })();
 
 // ----- Hero background video -----
@@ -317,4 +364,173 @@
     if (current && e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) close(false);
   });
   window.addEventListener("resize", function () { if (window.innerWidth <= 1180) close(false); });
+})();
+
+// ----- Drawer navigation (mobile/tablet: the hamburger opens it) -----
+// Built from the desktop nav + mega menus so both menus always list the same links.
+(function () {
+  var dlg = document.getElementById("mobile-nav");
+  var toggle = document.querySelector(".sidebar-toggle");
+  if (!dlg || !toggle || typeof dlg.showModal !== "function") return;
+  var body = dlg.querySelector(".mnav__body");
+
+  document.querySelectorAll(".menus > .menu-item").forEach(function (item) {
+    var id = item.getAttribute("aria-controls");
+    var label = item.textContent.trim();
+    if (!id) { // plain link (Security, Customer Stories)
+      var a = document.createElement("a");
+      a.className = "mnav__link"; a.href = item.getAttribute("href"); a.textContent = label;
+      body.appendChild(a);
+      return;
+    }
+    var panel = document.getElementById(id);
+    var group = document.createElement("details");
+    group.className = "mnav__group";
+    var sum = document.createElement("summary");
+    sum.className = "mnav__link";
+    sum.textContent = label;
+    group.appendChild(sum);
+    var list = document.createElement("ul");
+    list.className = "mnav__list";
+    panel.querySelectorAll(".mega__item").forEach(function (src) {
+      var li = document.createElement("li");
+      var a = src.cloneNode(true);
+      a.className = "mnav__item";
+      a.removeAttribute("tabindex");
+      var desc = a.querySelector(".mega__desc"); if (desc) desc.remove();
+      var icon = a.querySelector(".mega__icon"); if (icon) icon.className = "mnav__icon";
+      li.appendChild(a); list.appendChild(li);
+    });
+    var all = panel.querySelector(".mega__all");
+    if (all) {
+      var li2 = document.createElement("li");
+      var more = document.createElement("a");
+      more.className = "mnav__all"; more.href = all.getAttribute("href");
+      more.textContent = all.textContent.trim();
+      li2.appendChild(more); list.appendChild(li2);
+    }
+    group.appendChild(list);
+    // Only one group open at a time keeps the drawer short
+    group.addEventListener("toggle", function () {
+      if (!group.open) return;
+      body.querySelectorAll(".mnav__group[open]").forEach(function (g) { if (g !== group) g.open = false; });
+    });
+    body.appendChild(group);
+  });
+
+  function open() {
+    dlg.showModal();
+    toggle.setAttribute("aria-expanded", "true");
+    document.body.classList.add("has-dialog");
+  }
+  function close() { if (dlg.open) dlg.close(); }
+
+  toggle.addEventListener("click", open);
+  dlg.querySelector(".mnav__close").addEventListener("click", close);
+  dlg.addEventListener("click", function (e) {
+    if (e.target === dlg) { close(); return; } // backdrop
+    var a = e.target.closest("a");
+    if (!a) return;
+    var seg = a.getAttribute("data-segment-link");
+    if (seg) { var tab = document.getElementById("tab-" + seg); if (tab) tab.click(); }
+    var href = a.getAttribute("href") || "";
+    var target = href.length > 1 && href.charAt(0) === "#" ? document.getElementById(href.slice(1)) : null;
+    if (!target) { close(); return; } // placeholder links: the toast handler explains
+    // Close first (unlocks scrolling, skips refocusing the hamburger), then jump to the section
+    e.preventDefault();
+    pending = { target: target, href: href };
+    close();
+  });
+  // The browser restores focus to the hamburger when a modal dialog closes (which scrolls
+  // to the top), so the jump to the chosen section runs after that, in the close handler.
+  var pending = null;
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  dlg.addEventListener("close", function () {
+    toggle.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("has-dialog");
+    body.querySelectorAll(".mnav__group[open]").forEach(function (g) { g.open = false; });
+    if (!pending) { toggle.focus({ preventScroll: true }); return; }
+    var p = pending; pending = null;
+    history.pushState(null, "", p.href);
+    p.target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  });
+
+  // Language switch is visual only for now (no EN copy yet)
+  dlg.querySelectorAll(".mnav__lang-btn").forEach(function (b, _, all) {
+    b.addEventListener("click", function () {
+      Array.prototype.forEach.call(dlg.querySelectorAll(".mnav__lang-btn"), function (x) {
+        x.classList.toggle("is-active", x === b); x.setAttribute("aria-pressed", String(x === b));
+      });
+    });
+  });
+})();
+
+// ----- Placeholder links (href="#"): no jump to the top of the page -----
+// Destinations aren't available yet; tell the user instead of silently scrolling to the top.
+// When a real URL is set on a link, this handler no longer applies to it.
+(function () {
+  var toast = document.createElement("div");
+  toast.className = "toast";
+  toast.setAttribute("role", "status");
+  toast.setAttribute("aria-live", "polite");
+  document.body.appendChild(toast);
+  var timer;
+
+  function show(msg) {
+    toast.textContent = msg;
+    toast.classList.add("is-visible");
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove("is-visible"); }, 2600);
+  }
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href="#"]');
+    if (!a) return;
+    e.preventDefault();
+    show("Halaman ini sedang disiapkan. Segera tersedia.");
+  });
+})();
+
+// ----- Footer: keep the copyright year current -----
+document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+// ----- Floating bar: hide while the reader is idle, bring it back on any activity -----
+(function () {
+  var nav = document.querySelector(".navbar");
+  if (!nav) return;
+  var IDLE_MS = 2500; // no mouse / scroll / touch / key input for this long = "reading"
+  var timer = null;
+
+  function busy() {
+    // Never hide while the user is interacting with the navigation itself
+    return !nav.classList.contains("is-compact") ||
+      nav.matches(":hover") ||
+      nav.contains(document.activeElement) ||
+      document.body.classList.contains("has-dialog") ||
+      !!nav.querySelector('[aria-expanded="true"]');
+  }
+  function arm() {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (busy()) { arm(); return; }
+      nav.classList.add("is-idle");
+    }, IDLE_MS);
+  }
+  function wake() {
+    if (nav.classList.contains("is-idle")) nav.classList.remove("is-idle");
+    arm();
+  }
+
+  var last = 0;
+  function onActivity() {
+    var now = Date.now();
+    if (now - last < 100) return; // mousemove fires a lot; 10×/s is plenty
+    last = now;
+    wake();
+  }
+  ["mousemove", "scroll", "wheel", "touchstart", "keydown", "pointerdown"].forEach(function (type) {
+    window.addEventListener(type, onActivity, { passive: true });
+  });
+  nav.addEventListener("focusin", wake);
+  arm();
 })();

@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261128k" />
 </head>
-<body>
+<body id="top">
 
 <!-- ============ NAVBAR ============ -->
 <header class="navbar">
@@ -20,10 +20,10 @@
   </div>
   <div class="mainbar">
     <div class="mainbar__left">
-      <button class="sidebar-toggle" type="button" aria-label="Buka menu hukumonline">
+      <button class="sidebar-toggle" type="button" aria-label="Buka menu" aria-haspopup="dialog" aria-controls="mobile-nav" aria-expanded="false">
         <img src="assets/list.svg" width="32" height="32" alt="" />
       </button>
-      <a class="hol-logo" href="#" aria-label="hukumonline"><img src="assets/hol-white.png" alt="hukumonline" /></a>
+      <a class="hol-logo" href="#top" aria-label="hukumonline"><img src="assets/hol-white.png" alt="hukumonline" /></a>
       <nav class="menus" aria-label="Navigasi utama">
         <button class="menu-item" type="button" aria-expanded="false" aria-controls="mega-platform">Platform <img src="assets/caret-down.svg" width="16" height="16" alt="" /></button>
         <button class="menu-item" type="button" aria-expanded="false" aria-controls="mega-solutions">Solutions <img src="assets/caret-down.svg" width="16" height="16" alt="" /></button>
@@ -331,7 +331,7 @@
       </header>
       <div class="security">
         <div class="security__visual">
-          <div class="security__shot"><img loading="lazy" decoding="async" src="assets/security-illustration.png" alt="Ilustrasi keamanan data AIlex" /></div>
+          <div class="security__shot"><img loading="lazy" decoding="async" src="assets/security-illustration.jpg" alt="Ilustrasi keamanan data AIlex" /></div>
           <img loading="lazy" decoding="async" class="security__gif" src="assets/gif.svg" width="32" height="32" alt="" />
           <img loading="lazy" decoding="async" class="security__logo" src="assets/ailex-logo-default.png" alt="AIlex" />
         </div>
@@ -504,7 +504,7 @@
         <article class="tcard tcard--video">
           <!-- data-video-id: DUMMY YouTube video (Big Buck Bunny, Blender Foundation). Ganti dengan ID video testimoni asli. -->
           <button class="tvideo" type="button" aria-haspopup="dialog" aria-controls="video-dialog" data-video-id="aqz-KE-bpKQ" data-video-title="Video testimoni Sylvia Marisa Mauren" aria-label="Putar video testimoni Sylvia Marisa Mauren">
-            <img loading="lazy" decoding="async" class="tvideo__bg" src="assets/customer-video.png" alt="" />
+            <img loading="lazy" decoding="async" class="tvideo__bg" src="assets/customer-video.jpg" alt="" />
             <span class="tvideo__overlay"></span>
             <img loading="lazy" decoding="async" class="tvideo__play" src="assets/play-circle.svg" width="32" height="32" alt="" />
           </button>
@@ -623,7 +623,94 @@
   </section>
 </main>
 
+<!-- ============ FOOTER (HOL Design System 2.0 › Footer, Desktop/Bahasa) ============ -->
+<footer class="footer">
+  <div class="footer__main">
+    <div class="footer__brand">
+      <a class="footer__logo" href="#top" aria-label="hukumonline — kembali ke atas"><img loading="lazy" decoding="async" src="assets/footer/logo-hol.png" width="160" height="80" alt="hukumonline" /></a>
+      <address class="footer__contact">
+        <p class="footer__contact-row"><img src="assets/footer/location.svg" width="16" height="15" alt="" /><span>AD Premier 9th floor, Jl. TB Simatupang No.5 Ragunan, Pasar Minggu, Jakarta Selatan  12550, DKI Jakarta, Indonesia</span></p>
+        <p class="footer__contact-row"><img src="assets/footer/phone.svg" width="16" height="16" alt="" /><span><a href="tel:+622122708910">Phone: +62 21 - 2270 - 8910</a><br />Fax: +62 21 - 2270 - 8909</span></p>
+        <p class="footer__contact-row"><img src="assets/footer/envelope.svg" width="16" height="16" alt="" /><span><a href="mailto:customer@hukumonline.com">customer@hukumonline.com</a><br /><a href="mailto:redaksi@hukumonline.com">redaksi@hukumonline.com</a></span></p>
+      </address>
+      <ul class="footer__social" aria-label="Media sosial hukumonline">
+        <li><a href="#" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="24" height="24" alt="" /></a></li>
+        <li><a href="#" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="24" height="24" alt="" /></a></li>
+        <li><a href="#" aria-label="LinkedIn"><img src="assets/footer/linkedin.svg" width="24" height="24" alt="" /></a></li>
+        <li><a href="#" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="24" height="24" alt="" /></a></li>
+        <li><a href="#" aria-label="X"><img src="assets/footer/x.svg" width="24" height="24" alt="" /></a></li>
+        <li><a href="#" aria-label="TikTok"><span class="footer__tiktok"><img src="assets/footer/tiktok-glyph.svg" alt="" /></span></a></li>
+      </ul>
+    </div>
+
+    <div class="footer__right">
+      <nav class="footer__cols" aria-label="Tautan footer">
+        <div class="footer__col footer__col--narrow">
+          <h2 class="footer__heading">Pro</h2>
+          <ul><li><a href="#">Analisis Hukum</a></li><li><a href="#">Pusat Data</a></li><li><a href="#">Legal Intelligence Updates</a></li><li><a href="#">Premium Stories</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <h2 class="footer__heading">Solusi</h2>
+          <ul><li><a href="#">University Solution</a></li><li><a href="#">Regulatory Compliance System</a></li><li><a href="#">Document Management System</a></li><li><a href="#">Izin Usaha</a></li><li><a href="#">Konsultasi Hukum</a></li><li><a href="#">Pembuatan Dokumen</a></li><li><a href="#">Hukumonline 360</a></li></ul>
+        </div>
+        <div class="footer__col footer__col--narrow">
+          <h2 class="footer__heading">Info Hukum</h2>
+          <ul><li><a href="#">Klinik</a></li><li><a href="#">Hukumonline Stream</a></li><li><a href="#">Jurnal</a></li><li><a href="#">Berita</a></li><li><a href="#">Data Pribadi</a></li></ul>
+        </div>
+        <div class="footer__col footer__col--mid">
+          <h2 class="footer__heading">Events &amp; Awards</h2>
+          <ul><li><a href="#">Events</a></li><li><a href="#">Awards</a></li><li><a href="#">Publikasi Online</a></li><li><a href="#">Online Course</a></li><li><a href="#">PKPA</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <h2 class="footer__heading">Hukumonline</h2>
+          <ul><li><a href="#">Tentang Kami</a></li><li><a href="#">Katalog Produk</a></li><li><a href="#">Redaksi</a></li><li><a href="#">Pedoman Media Siber</a></li><li><a href="#">Kode Etik</a></li><li><a href="#">Syarat Penggunaan Layanan</a></li><li><a href="#">Bantuan &amp; FAQ</a></li><li><a href="#">Karir</a></li></ul>
+        </div>
+      </nav>
+      <div class="footer__badges" aria-label="Sertifikasi dan registrasi">
+        <span class="footer__iso"><img loading="lazy" decoding="async" src="assets/footer/iso-27001-9001.png" width="156" height="56" alt="Bureau Veritas Certified ISO 27001 &amp; ISO 9001" /></span>
+        <span class="footer__kan" role="img" aria-label="Komite Akreditasi Nasional (KAN)">
+          <img src="assets/footer/kan-v1.svg" alt="" class="kan__a" />
+          <img src="assets/footer/kan-v2.svg" alt="" class="kan__b" />
+          <img src="assets/footer/kan-v3.png" alt="" class="kan__c" />
+          <img src="assets/footer/kan-v4.svg" alt="" class="kan__d" />
+          <img src="assets/footer/kan-v5.svg" alt="" class="kan__e" />
+        </span>
+        <span class="footer__ukas" role="img" aria-label="UKAS Management Systems 0008">
+          <img loading="lazy" decoding="async" src="assets/footer/ukas.png" alt="" class="ukas__mark" />
+          <img src="assets/footer/ukas-0008.svg" alt="" class="ukas__num" />
+        </span>
+        <span class="footer__kominfo"><img loading="lazy" decoding="async" src="assets/footer/kominfo.png" alt="Terdaftar di Kominfo" /></span>
+        <img loading="lazy" decoding="async" class="footer__trusted" src="assets/footer/trusted.png" width="64" height="64" alt="Trusted" />
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__bar">
+    <p class="footer__copy"><img src="assets/footer/copyright.svg" width="24" height="24" alt="" /><span><span data-year>2026</span> Hak Cipta Milik Hukumonline.com</span></p>
+    <p class="footer__legal"><a href="#">Pengaturan Cookie</a><img src="assets/footer/dot.svg" width="4" height="4" alt="" /><a href="#">Informasi Cookie</a></p>
+  </div>
+</footer>
+
 <!-- ============ VIDEO DIALOG (YouTube, privacy-enhanced embed) ============ -->
+<!-- ============ MOBILE / DRAWER NAV (sections are built by script.js from the mega menus) ============ -->
+<dialog class="mnav" id="mobile-nav" aria-label="Menu">
+  <div class="mnav__head">
+    <img src="assets/hol-white.png" alt="hukumonline" class="mnav__logo" />
+    <button class="mnav__close" type="button" aria-label="Tutup menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <nav class="mnav__body" aria-label="Navigasi utama"></nav>
+  <div class="mnav__foot">
+    <div class="mnav__lang" role="group" aria-label="Bahasa">
+      <button type="button" class="mnav__lang-btn is-active" aria-pressed="true">ID</button>
+      <button type="button" class="mnav__lang-btn" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn--outline-dark mnav__login" href="#">Masuk</a>
+    <a class="btn btn--yellow mnav__cta" href="#">Coba Gratis</a>
+  </div>
+</dialog>
+
 <dialog class="video-dialog" id="video-dialog" aria-label="Video testimoni">
   <div class="video-dialog__box">
     <button class="video-dialog__close" type="button" aria-label="Tutup video">
@@ -633,6 +720,6 @@
   </div>
 </dialog>
 
-<script src="script.js"></script>
+<script src="script.js?v=20261128k"></script>
 </body>
 </html>
